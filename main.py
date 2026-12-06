@@ -10,7 +10,7 @@ import os
 ENTRY = (
     "Thank you for your email, I am out of the office until 1 January 2100 "
     "and will answer then, right after I finish the other 9,999 messages "
-    "I ignored first"
+    "I ignored on purpose"
 )
 
 
